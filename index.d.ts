@@ -6630,7 +6630,7 @@ declare namespace cytoscape {
     function use(module: Ext): void;
     /**
      * Surpress Cytoscape internal warnings globally with a flag.
-     * @param condition If true, all Cytoscape warnings are surpressed.
+     * @param condition If false, all Cytoscape warnings are surpressed.
      * https://js.cytoscape.org/#core/initialisation
      */
     function warnings(condition: boolean): void;
